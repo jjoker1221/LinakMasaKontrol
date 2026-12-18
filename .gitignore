@@ -1,0 +1,22 @@
+# Python & venv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build & packaging outputs
+build/
+dist/
+installer_output/
+*.spec
+*.old
+
+# User local config
+config.json
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
