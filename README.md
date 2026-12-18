@@ -1,6 +1,22 @@
-# Linak Masa Kontrolü
+<p align="center">
+  <img src="app_icon.png" alt="Linak Masa Kontrolü Logo" width="96" />
+</p>
 
-Windows 10/11 için **LINAK BLE** adaptörlü (`BLE2LIN`, `DPG`, `IKEA IDÅSEN`) motorlu masaları doğrudan bilgisayar üzerinden kontrol etmenizi sağlayan açık kaynaklı masaüstü uygulaması.
+<h1 align="center">Linak Masa Kontrolü</h1>
+
+<p align="center">
+  Windows 10/11 için <b>LINAK BLE</b> adaptörlü (<code>BLE2LIN</code>, <code>DPG</code>, <code>IKEA IDÅSEN</code>) motorlu masaları doğrudan bilgisayar üzerinden kontrol etmenizi sağlayan açık kaynaklı masaüstü uygulaması.
+</p>
+
+<p align="center">
+  <img src="main.png" alt="Linak Masa Kontrolü Ana Pencere" width="680" />
+</p>
+
+<p align="center">
+  <img src="widget.png" alt="Yarı Şeffaf Sabit Mini Widget" />
+  <br />
+  <sub><em>Ayarlardan açılabilen yarı şeffaf, sürüklenebilir sabit mini widget</em></sub>
+</p>
 
 ## Özellikler
 - **Doğrudan Windows WinRT BLE GATT sürücüsü:** Windows ile eşli masalara reklam (advertising) yapmasa bile hızlıca bağlanır; canlı yükseklik (cm) ve hız verisini okur.
